@@ -178,6 +178,9 @@ img {
 }
 
 .logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
     font-size: 1.25rem;
     font-family: 'Playfair Display', serif;
     color: var(--text-color);
