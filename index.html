@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estúdio Dajúh | Fotografia de Gestantes e Bebês</title>
+    <meta name="description" content="Especialista em fotografia de Gestantes e Bebês. 15 anos registrando lembranças que viram heranças em Brodowski - SP.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <!-- Navbar (Hidden initially, liquid glass on scroll) -->
+    <nav id="navbar" class="liquid-nav">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <i class="fas fa-star header-star"></i>
+                <span class="logo-text">Estúdio <b>Dajúh</b></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">Sobre Juliana</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#contato">Orçamento</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#contato" class="btn-contato-mobile">CONTATO</a>
+                <button class="mobile-toggle" id="menuOpen"><i class="fas fa-bars"></i></button>
+            </div>
+            <a href="https://wa.me/55016991176112" class="nav-cta" target="_blank">
+                <i class="fab fa-whatsapp"></i> Agendar
+            </a>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <button class="menu-close" id="menuClose"><i class="fas fa-times"></i></button>
+        <div class="menu-content">
+            <ul class="mobile-nav-links">
+                <li><a href="#home">INÍCIO</a></li>
+                <li><a href="#depoimentos">DEPOIMENTOS</a></li>
+                <li><a href="#portfolio">PORTFÓLIO</a></li>
+                <li><a href="#sobre">SOBRE</a></li>
+                <li><a href="#portfolio">SERVIÇOS</a></li>
+                <li><a href="#contato">FAQ</a></li>
+            </ul>
+            <div class="menu-divider"></div>
+            <a href="#contato" class="menu-contato-link">CONTATO</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg">
+                <img src="assets/dajuh.jpeg" alt="Juliana - Estúdio Dajúh" class="bg-img">
+                <div class="overlay"></div>
+            </div>
+            <div class="container hero-container">
+                <div class="hero-content fade-up">
+                    <span class="badge">Especialista em Gestantes e Bebês</span>
+                    <h1>Lembranças que viram <span class="highlight">heranças.</span></h1>
+                    <p>Há 15 anos eternizando o amor e a pureza em cada detalhe, transformando frações de segundo em memórias para a vida toda.</p>
+                    <div class="hero-actions">
+                        <a href="https://wa.me/55016991176112" target="_blank" class="btn-primary">
+                            <i class="fab fa-whatsapp"></i> Fale Comigo
+                        </a>
+                        <a href="#portfolio" class="btn-secondary">Ver Portfólio</a>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down">
+                <div class="mouse"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="sobre" class="section">
+            <div class="container about-grid">
+                <div class="about-image-wrapper reveal">
+                    <img src="assets/dajuh1.png" alt="Sobre o Estúdio Dajúh" class="about-img">
+                    <div class="glass-card experience-card">
+                        <span class="number">15+</span>
+                        <span class="text">Anos de<br>Experiência</span>
+                    </div>
+                </div>
+                <div class="about-text reveal delay-1">
+                    <h2>Muito prazer, <br>sou a <span class="highlight">Juliana</span></h2>
+                    <p class="subtitle">A alma por trás do Estúdio Dajúh.</p>
+                    <p>Com um olhar sensível e apurado, dedico minha vida a capturar a essência da maternidade e os primeiros momentos da infância.</p>
+                    <p>Acredito que cada família tem uma história única e merece ser contada de forma atemporal, minimalista e autêntica. Minha maior recompensa é entregar em suas mãos aquilo que o tempo não pode apagar.</p>
+                    <ul class="features">
+                        <li><i class="fas fa-camera"></i> Fotografia de Gestantes</li>
+                        <li><i class="fas fa-baby"></i> Fotografia de Bebês</li>
+                        <li><i class="fas fa-heart"></i> Ensaios de Família</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio / Gallery Section -->
+        <section id="portfolio" class="section bg-light">
+            <div class="container">
+                <div class="section-title-wrapper text-center reveal">
+                    <h2>Nosso <span class="highlight">Portfólio</span></h2>
+                    <p>Um pequeno vislumbre do amor que registramos diariamente.</p>
+                </div>
+                
+                <div class="masonry-grid reveal delay-1">
+                    <div class="masonry-item"><img src="assets/dajuh2.png" alt="Portfólio Estúdio Dajúh"></div>
+                    <div class="masonry-item tall"><img src="assets/dajuh3.png" alt="Portfólio Estúdio Dajúh"></div>
+                    <div class="masonry-item wide"><img src="assets/dajuh4.png" alt="Portfólio Estúdio Dajúh"></div>
+                    <div class="masonry-item tall"><img src="assets/dajuh5.png" alt="Portfólio Estúdio Dajúh"></div>
+                    <div class="masonry-item"><img src="assets/dajuh6.png" alt="Portfólio Estúdio Dajúh"></div>
+                    <div class="masonry-item wide"><img src="assets/dajuh7.png" alt="Portfólio Estúdio Dajúh"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="depoimentos" class="section bg-light">
+            <div class="container">
+                <div class="section-title-wrapper text-center reveal">
+                    <h2>Mães que <span class="highlight">Recomendam</span></h2>
+                    <p>O que dizem as famílias que já viveram a experiência no Estúdio Dajúh.</p>
+                </div>
+                <div class="testimonials-grid reveal delay-1">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="quote">"As fotos do primeiro aninho do nosso filho ficaram simplesmente mágicas. A Juliana tem o dom de registrar os sorrisos mais sinceros."</p>
+                        <h4 class="author">- Mariana & Lucas</h4>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="quote">"Meu ensaio de gestante superou todas as expectativas. Me senti acolhida, linda, e o resultado final é de arrancar suspiros!"</p>
+                        <h4 class="author">- Camila Rodrigues</h4>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="quote">"Tivemos uma experiência incrível no estúdio. O ambiente é perfeito para recém-nascidos e a Ju é pura calma e carinho. Recomendo de olhos fechados."</p>
+                        <h4 class="author">- Amanda Ferreira</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Promo Section -->
+        <section class="section promo-cta">
+            <div class="container text-center reveal">
+                <h2 class="playfair">Pronta para eternizar a sua história?</h2>
+                <p>Agende seu ensaio hoje mesmo e garanta as melhores datas.</p>
+                <a href="https://wa.me/55016991176112" class="btn-primary large" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Agendar pelo WhatsApp
+                </a>
+            </div>
+        </section>
+
+        <!-- Contact & Budget Section -->
+        <section id="contato" class="section">
+            <div class="container contact-grid">
+                <div class="contact-info reveal">
+                    <h2>Peça seu <span class="highlight">Orçamento</span></h2>
+                    <p>Nosso estúdio está de portas abertas. Preencha o formulário ou fale conosco diretamente no WhatsApp para receber nossa tabela de valores e pacotes.</p>
+                    
+                    <div class="info-block">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Localização</h4>
+                            <p>Walter Barreto da Costa, 65<br>Brodowski, SP - 14340-011</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-block">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp Direto</h4>
+                            <p><a href="https://wa.me/55016991176112" target="_blank">(16) 99117-6112</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-block">
+                        <i class="fab fa-instagram"></i>
+                        <div>
+                            <h4>Nosso Instagram</h4>
+                            <p><a href="https://instagram.com/estudiodajuh.fotografia" target="_blank">@estudiodajuh.fotografia</a></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-card reveal delay-1">
+                    <div class="glass-form-container">
+                        <h3>Formulário de Orçamento</h3>
+                        <form id="budgetForm" onsubmit="event.preventDefault(); window.open('https://wa.me/55016991176112?text=Olá,%20gostaria%20de%20receber%20um%20orçamento%20para%20ensaio.', '_blank');">
+                            <input type="text" placeholder="Seu Nome Completo" required>
+                            <input type="tel" placeholder="Seu Telefone/WhatsApp" required>
+                            <select required>
+                                <option value="" disabled selected>Qual o estilo de ensaio desejado?</option>
+                                <option>Ensaio Gestante</option>
+                                <option>Ensaio Bebê / Newborn</option>
+                                <option>Acompanhamento Mensal</option>
+                                <option>Ensaio de Família</option>
+                                <option>Outros</option>
+                            </select>
+                            <textarea rows="3" placeholder="Mensagem / Data prevista..." style="width: 100%; padding: 16px 20px; margin-bottom: 20px; border: 1px solid rgba(0,0,0,0.1); border-radius: 16px; font-family: 'Outfit'; font-size: 1rem; background: var(--bg-color); resize: none;"></textarea>
+                            <button type="submit" class="btn-primary w-full">Receber Orçamento</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2026 Estúdio Dajúh. Todos os direitos reservados.</p>
+            <p class="small-text">Feito com paixão em Brodowski - SP.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
